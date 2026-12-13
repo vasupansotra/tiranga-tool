@@ -1,0 +1,6 @@
+{
+  "name": "WinGo 30s Analytics",
+  "description": "Real-time BIG vs SMALL WinGo 30-second analytics dashboard with WebSockets, SQLite history, Chart.js comparisons, and Chrome window bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
